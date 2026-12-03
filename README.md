@@ -5,7 +5,7 @@
 Building software. Engineering systems. Connecting ideas.
 
 [![GitHub](https://img.shields.io/badge/GitHub-EinsWurmi-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EinsWurmi)
-[![EpycSolutions](https://img.shields.io/badge/EpycSolutions-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/epycsolutions)
+[![EpycSolutions](https://img.shields.io/badge/EpycSolutions-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/epycsolutionseu)
 
 ---
 
@@ -122,6 +122,6 @@ A selection of languages, frameworks and tools I work with.
 ## Find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-EinsWurmi-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EinsWurmi)
-[![EpycSolutions](https://img.shields.io/badge/EpycSolutions-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/epycsolutions)
+[![EpycSolutions](https://img.shields.io/badge/EpycSolutions-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/epycsolutionseu)
 
 *Designed with intention. Built with purpose. Engineered to last.*
